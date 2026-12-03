@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/raiz" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="20dp" android:background="#F8FAFC">
+<TextView android:id="@+id/titulo" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Coordenadas táctiles" android:textSize="26sp" android:textStyle="bold" android:textColor="#1E293B"/>
+<TextView android:id="@+id/descripcion" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Muestra X e Y en píxeles relativos a la zona táctil." android:textSize="15sp" android:textColor="#475569" android:paddingBottom="16dp"/>
+<TextView android:id="@+id/salida" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Toca la zona inferior" android:textSize="18sp" android:padding="8dp" /><FrameLayout android:id="@+id/zona" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:background="#E0E7FF" />
+</LinearLayout>

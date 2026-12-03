@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@+id/raiz" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="20dp" android:background="#F8FAFC">
+<TextView android:id="@+id/titulo" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Orientación del dispositivo" android:textSize="26sp" android:textStyle="bold" android:textColor="#1E293B"/>
+<TextView android:id="@+id/descripcion" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Calcula azimut, pitch y roll con acelerómetro y magnetómetro." android:textSize="15sp" android:textColor="#475569" android:paddingBottom="16dp"/>
+<TextView android:id="@+id/estado" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Consultando sensores..." android:textSize="18sp" android:padding="8dp" android:textColor="#475569"/><TextView android:id="@+id/salida" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Esperando lecturas" android:textSize="18sp" android:padding="8dp" />
+</LinearLayout>
